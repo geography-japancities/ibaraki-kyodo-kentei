@@ -1,0 +1,1 @@
+# ibaraki-kyodo-kentei
